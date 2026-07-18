@@ -2,7 +2,7 @@
 
 ## Présentation du Projet
 
-Ce projet est une application en ligne de commande développée en Python permettant de gérer une liste d'étudiants. Il offre des fonctionnalités de base pour ajouter, lister, rechercher et supprimer des étudiants à partir d'une source de données locale (fichier texte).
+Cet apllication est une application en ligne de commande développée en Python permettant de gérer une liste d'étudiants. Il offre des fonctionnalités de base pour ajouter, lister, rechercher et supprimer des étudiants à partir d'une source de données locale (fichier texte).
 
 ## Fonctionnalités
 
