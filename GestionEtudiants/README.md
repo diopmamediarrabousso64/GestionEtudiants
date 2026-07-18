@@ -4,9 +4,13 @@
 
 ## Fonctionnalités
 
+- **Ajout d'étudiants :** Possibilité d'ajouter de nouveaux étudiants avec leurs informations (nom, prénom, âge, classe, etc.).
+- **Consultation :** Affichage de la liste complète des étudiants.
+- **Sauvegarde des données :** Les données des étudiants sont conservées et lues depuis le fichier `data/etudiants.txt`.
+
 ## Structure du Projet
 
-- `main.py` : changer
+- `main.py` : changer puis changer
 - `etudiant.py` : Contient la définition de la classe ou de la structure de données représentant un étudiant.
 - `utils.py` : Fonctions utilitaires (lecture/écriture de fichiers, formatage des données, etc.).
 - `data/etudiants.txt` : Fichier de base de données (format texte) pour le stockage des étudiants.
