@@ -1,10 +1,12 @@
 # Gestion d'Étudiants
 
+
+
 ## Fonctionnalités
 
 ## Structure du Projet
 
-- `main.py` : Point d'entrée principal de l'application.
+- `main.py` : changer
 - `etudiant.py` : Contient la définition de la classe ou de la structure de données représentant un étudiant.
 - `utils.py` : Fonctions utilitaires (lecture/écriture de fichiers, formatage des données, etc.).
 - `data/etudiants.txt` : Fichier de base de données (format texte) pour le stockage des étudiants.
