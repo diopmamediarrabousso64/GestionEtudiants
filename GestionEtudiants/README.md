@@ -1,14 +1,16 @@
 # Gestion d'Étudiants
 
-## Présentation du Projet
 
-Ce projet est une application en ligne de commande développée en Python permettant de gérer une liste d'étudiants. Il offre des fonctionnalités de base pour ajouter, lister, rechercher et supprimer des étudiants à partir d'une source de données locale (fichier texte).
 
 ## Fonctionnalités
 
+- **Ajout d'étudiants :** Possibilité d'ajouter de nouveaux étudiants avec leurs informations (nom, prénom, âge, classe, etc.).
+- **Consultation :** Affichage de la liste complète des étudiants.
+- **Sauvegarde des données :** Les données des étudiants sont conservées et lues depuis le fichier `data/etudiants.txt`.
+
 ## Structure du Projet
 
-- `main.py` : Point d'entrée principal de l'application.
+- `main.py` : changer puis changer
 - `etudiant.py` : Contient la définition de la classe ou de la structure de données représentant un étudiant.
 - `utils.py` : Fonctions utilitaires (lecture/écriture de fichiers, formatage des données, etc.).
 - `data/etudiants.txt` : Fichier de base de données (format texte) pour le stockage des étudiants.
