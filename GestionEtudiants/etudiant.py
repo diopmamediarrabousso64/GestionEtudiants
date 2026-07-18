@@ -41,6 +41,22 @@ class GestionEtudiants:
             print(f"{et['Matricule']:<10} | {et['Nom']:<15} | {et['Prénom']:<15} | {et['Âge']:<5} | {et['Classe']:<10} | {et['Moyenne']:<8}")
         print("\n")
 
+    def rechercher_etudiant(self, matricule):
+        """Recherche et affiche les informations d'un étudiant à partir de son matricule."""
+        for et in self.etudiants:
+            if et["Matricule"] == matricule:
+                print(f"\n--- Informations de l'étudiant {matricule} ---")
+                print(f"Nom       : {et['Nom']}")
+                print(f"Prénom    : {et['Prénom']}")
+                print(f"Âge       : {et['Âge']}")
+                print(f"Classe    : {et['Classe']}")
+                print(f"Moyenne   : {et['Moyenne']}")
+                print("-" * (34 + len(matricule)))
+                return et
+        
+        print(f"Erreur : Aucun étudiant trouvé avec le matricule {matricule}.")
+        return None
+
     def modifier_etudiant(self, matricule, nouvelles_infos):
         """Modifie les informations d'un étudiant existant (identifié par son matricule)."""
         for et in self.etudiants:

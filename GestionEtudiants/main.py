@@ -6,10 +6,11 @@ def afficher_menu():
     print("==============================")
     print("1. Ajouter un étudiant")
     print("2. Afficher les étudiants")
-    print("3. Modifier un étudiant")
-    print("4. Supprimer un étudiant")
-    print("5. Afficher les statistiques")
-    print("6. Quitter")
+    print("3. Rechercher un étudiant")
+    print("4. Modifier un étudiant")
+    print("5. Supprimer un étudiant")
+    print("6. Afficher les statistiques")
+    print("7. Quitter")
 
 def main():
     gestion = GestionEtudiants()
@@ -36,6 +37,11 @@ def main():
             gestion.afficher_etudiants()
             
         elif choix == '3':
+            print("\n--- Recherche d'un étudiant ---")
+            matricule = input("Entrez le matricule de l'étudiant à rechercher : ")
+            gestion.rechercher_etudiant(matricule)
+            
+        elif choix == '4':
             print("\n--- Modification d'un étudiant ---")
             matricule = input("Entrez le matricule de l'étudiant à modifier : ")
             print("Laissez le champ vide et appuyez sur Entrée si vous ne souhaitez pas le modifier.")
@@ -69,20 +75,20 @@ def main():
             else:
                 print("Aucune modification apportée.")
                 
-        elif choix == '4':
+        elif choix == '5':
             print("\n--- Suppression d'un étudiant ---")
             matricule = input("Entrez le matricule de l'étudiant à supprimer : ")
             gestion.supprimer_etudiant(matricule)
             
-        elif choix == '5':
+        elif choix == '6':
             gestion.afficher_statistiques()
             
-        elif choix == '6':
+        elif choix == '7':
             print("\nFermeture de l'application. Au revoir !")
             break
             
         else:
-            print("\nChoix invalide. Veuillez sélectionner une option entre 1 et 6.")
+            print("\nChoix invalide. Veuillez sélectionner une option entre 1 et 7.")
 
 if __name__ == "__main__":
     main()
