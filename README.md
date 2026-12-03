@@ -1,19 +1,1 @@
-Gestion d'Étudiants
-Fonctionnalités
-Ajout d'étudiants : Possibilité d'ajouter de nouveaux étudiants avec leurs informations (nom, prénom, âge, classe, etc.).
-Consultation : Affichage de la liste complète des étudiants.
-Sauvegarde des données : Les données des étudiants sont conservées et lues depuis le fichier data/etudiants.txt.
-Structure du projet
-main.py: changer puis changer
-etudiant.py: Contient la définition de la classe ou de la structure de données représentant un étudiant.
-utils.py: Fonctions utilitaires (lecture/écriture de fichiers, formatage des données, etc.).
-data/etudiants.txt: Fichier de base de données (format texte) pour le stockage des étudiants.
-requirements.txt: Liste des dépendances du projet (si des bibliothèques externes sont utilisées).
-Prérequis
-Python 3.x installé sur votre machine.
-Installation et utilisation
-Clonez ce dépôt
-Installez les dépendances éventuelles (si ajoutées plus tard) avec : pip install -r requirements.txt.
-Lancez l'application avec la commande : python main.py.
-
 
